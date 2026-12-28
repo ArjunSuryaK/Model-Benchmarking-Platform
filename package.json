@@ -1,0 +1,42 @@
+{
+  "name": "ai-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Compare open language models locally in the browser with WebLLM and WebGPU.",
+  "keywords": ["ai", "llm", "llm-benchmark", "model-evaluation", "webllm", "webgpu", "nextjs", "typescript", "github-pages"],
+  "repository": { "type": "git", "url": "https://github.com/Aaqibhafeezkhan/AI-Benchmark.git" },
+  "homepage": "https://aaqibhafeezkhan.github.io/AI-Benchmark/",
+  "bugs": { "url": "https://github.com/Aaqibhafeezkhan/AI-Benchmark/issues" },
+  "license": "MIT",
+  "engines": { "node": ">=18.17.0" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "node scripts/lint.cjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test scripts/run-tests.cjs",
+    "screenshots": "node scripts/capture-screenshots.mjs"
+  },
+  "dependencies": {
+    "@mlc-ai/web-llm": "^0.2.89",
+    "next": "14.2.28",
+    "react": "^18",
+    "react-dom": "^18",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.5.4",
+    "@radix-ui/react-slider": "^1.2.0",
+    "@radix-ui/react-select": "^2.1.1",
+    "@radix-ui/react-separator": "^1.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "autoprefixer": "^10.0.1"
+  }
+}
