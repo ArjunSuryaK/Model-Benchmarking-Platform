@@ -21,7 +21,7 @@ The app does not require a Hugging Face token, hosted inference endpoint, backen
 Use Node.js 20 or the version recorded in `.nvmrc`.
 
 ```bash
-git clone https://github.com/Aaqibhafeezkhan/AI-Benchmark.git
+git clone https://ArjunSuryaK/Model-Benchmarking-Platform.git
 cd AI-Benchmark
 npm ci
 npm run dev
